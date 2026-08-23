@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Envelope">
+<meta name="description" content="Model your income, savings and spending across the year, and see it all in one live dashboard.">
+<title>Envelope · Budget</title>
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-mark" src="icon.svg" alt="">
+      <span class="brand-name">Envelope</span>
+    </div>
+    <button class="icon-btn" data-action="cycle-theme" id="themeBtn" aria-label="Toggle theme"></button>
+  </header>
+
+  <div id="installBanner"></div>
+
+  <main id="view"></main>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-action="nav" data-route="home" data-tab="home">
+      <span class="tab-ic"></span><span>Home</span>
+    </button>
+    <button class="tab-btn" data-action="nav" data-route="plan" data-tab="plan">
+      <span class="tab-ic"></span><span>Plan</span>
+    </button>
+    <button class="tab-btn" data-action="nav" data-route="spending" data-tab="spending">
+      <span class="tab-ic"></span><span>Spending</span>
+    </button>
+    <button class="tab-btn" data-action="nav" data-route="settings" data-tab="settings">
+      <span class="tab-ic"></span><span>Settings</span>
+    </button>
+  </nav>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toast" class="toast"></div>
+<datalist id="group-list"></datalist>
+
+<script src="seed.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
